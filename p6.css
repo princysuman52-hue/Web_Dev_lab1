@@ -1,0 +1,66 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: pink;
+    color: #333;
+}
+
+
+
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+
+
+main {
+    padding: 20px;
+}
+
+
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+
+
+h2 {
+    color: black;
+}
+
+
+
+article {
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+
+
+footer {
+    background-color:black;
+    color:white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,38 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding: 10px;
+}
+
+
+
+.box {
+    background-color: pink;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

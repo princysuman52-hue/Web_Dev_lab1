@@ -1,0 +1,45 @@
+/* Design Tokens */
+
+:root {
+    primary-color:pink;
+    text-color: black;
+    background-color: lightgrey;
+
+    heading-size: 30px;
+    paragraph-size: 16px;
+
+    space: 20px;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: pink;
+    color: white;
+}
+
+h1 {
+    font-size: 67px;
+    color: black;
+}
+
+h2 {
+    font-size: 24px;
+    color: black;
+}
+
+p {
+    font-size: 16px;
+    line-height: 2.0;
+}
+
+
+
+
+button {
+    background-color: black;
+    color: white;
+    padding: 2px 10px;
+    border: 20px;
+}
