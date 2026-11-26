@@ -107,6 +107,7 @@ footer {
 
     .footer-container {
         flex-direction: column;
+        margin:67px:
         gap: 20px;
     }
 
